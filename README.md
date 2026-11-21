@@ -28,8 +28,7 @@ I care about clean and, good UI/UX, and constantly improving my skills.
 
 ## Projekte
 
-- **PashaCity Roleplay**
-- **TexX Scripts**
+- **CatalystCity**
 
 ---
 
